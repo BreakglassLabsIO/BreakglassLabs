@@ -31,7 +31,7 @@ Generated at build time: `sitemap-index.xml`, `rss.xml`, `robots.txt`, `/.well-k
 `site.config.mjs` already has the domain (`breakglasslabs.io`), both email addresses and the LinkedIn page. Two values are left:
 
 - `bookingUrl` (Cal.com, Calendly or similar). While it's empty, every "Book a scoping call" button goes to `/contact/`
-- `headshot`, e.g. `/parker.jpg` after you drop a portrait photo (4:5, about 560×700 or larger) in `public/`. Until then the About page shows the logo mark
+- `headshot`, e.g. `/headshot.jpg` after you drop a portrait photo (4:5, about 560×700 or larger) in `public/`. Until then the About page shows the logo mark
 
 `public/_headers` needs no change unless you add third-party scripts (see analytics below).
 
