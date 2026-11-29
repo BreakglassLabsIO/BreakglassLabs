@@ -2,15 +2,15 @@
 // Edit these values, then rebuild. Nothing else in the site needs to change.
 export const SITE = {
   name: 'Breakglass Labs',
-  legalName: 'Breakglass Labs, LLC',
+  legalName: 'Breakglass Labs LLC',
   location: 'United States',
 
   // Your domain, with https:// and no trailing slash. Used for canonical links,
   // the sitemap, RSS and security.txt.
-  url: 'https://breakglasslabs.example',
+  url: 'https://breakglasslabs.io',
 
-  email: 'hello@breakglasslabs.example',
-  securityEmail: 'security@breakglasslabs.example',
+  email: 'hello@breakglasslabs.io',
+  securityEmail: 'security@breakglasslabs.io',
 
   // Scheduling link for scoping calls (Cal.com, Calendly, Google booking page).
   // Leave empty and every "Book a scoping call" button goes to the contact page.

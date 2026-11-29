@@ -1,6 +1,6 @@
 # breakglass-site
 
-Marketing site for Breakglass Labs, LLC. Built with [Astro](https://astro.build) as a fully static site and hosted on Cloudflare Pages.
+Marketing site for Breakglass Labs LLC ([breakglasslabs.io](https://breakglasslabs.io)). Built with [Astro](https://astro.build) as a fully static site and hosted on Cloudflare Pages.
 
 ```
 npm install
@@ -26,16 +26,14 @@ Needs Node 22 or newer (`.nvmrc` pins 22).
 
 Generated at build time: `sitemap-index.xml`, `rss.xml`, `robots.txt`, `/.well-known/security.txt`.
 
-## After you register the domain
+## Still to fill in
 
-1. **`site.config.mjs`**: set
-   - `url` to `https://<your domain>` (no trailing slash)
-   - `email` and `securityEmail`
-   - `bookingUrl` (Cal.com, Calendly or similar). While it's empty, every "Book a scoping call" button goes to `/contact/`
-   - `linkedin` (company page URL). The footer link appears once it's set
-   - `headshot`, e.g. `/parker.jpg` after you drop a portrait photo (4:5, about 560×700 or larger) in `public/`. Until then the About page shows the logo mark
-2. **`public/_headers`**: nothing to change unless you add third-party scripts (see analytics below).
-3. Rebuild and deploy.
+`site.config.mjs` already has the domain (`breakglasslabs.io`), both email addresses and the LinkedIn page. Two values are left:
+
+- `bookingUrl` (Cal.com, Calendly or similar). While it's empty, every "Book a scoping call" button goes to `/contact/`
+- `headshot`, e.g. `/parker.jpg` after you drop a portrait photo (4:5, about 560×700 or larger) in `public/`. Until then the About page shows the logo mark
+
+`public/_headers` needs no change unless you add third-party scripts (see analytics below).
 
 ## Deploying to Cloudflare Pages
 
