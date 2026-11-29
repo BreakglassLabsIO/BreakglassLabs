@@ -19,7 +19,7 @@ export const SITE = {
   // Company page URL, or leave empty to hide the LinkedIn link.
   linkedin: 'https://www.linkedin.com/company/breakglasslabs/',
 
-  // Path to a headshot in /public, for example '/images/parker-daudt.jpg'.
+  // Path to a headshot in /public, for example '/images/headshot.jpg'.
   // Leave empty to show the brand mark instead.
   headshot: '',
 
