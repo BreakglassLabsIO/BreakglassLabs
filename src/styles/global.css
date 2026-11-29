@@ -205,8 +205,10 @@ code, kbd, pre { font-family: var(--mono); }
   border-radius: var(--radius-md); padding: 16px 18px; overflow-x: auto; font-size: 14px; line-height: 1.6;
 }
 .prose pre code { background: none; border: 0; padding: 0; font-size: inherit; }
-.prose figure { margin: 32px 0; }
+.prose figure { margin: 32px 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .prose figure svg { display: block; width: 100%; height: auto; }
+/* Keep diagram text readable on phones: scroll sideways instead of shrinking it */
+@media (max-width: 640px) { .prose figure svg { min-width: 640px; } }
 .prose figcaption { font-size: 14px; color: var(--text-muted); margin-top: 8px; }
 .prose hr { border: 0; border-top: 1px solid var(--border); margin: 40px 0; }
 .prose table { width: 100%; border-collapse: collapse; font-size: 16px; }

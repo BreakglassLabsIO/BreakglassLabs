@@ -11,7 +11,7 @@ The attack has a name, tool poisoning, and a public record going back to [April 
 
 ## How a tool reaches the model
 
-1. The client asks each connected server for its tools with a `tools/list` request ([MCP specification](https://modelcontextprotocol.io/specification/2025-06-18/server/tools)).
+1. The client asks each connected server for its tools with a `tools/list` request ([MCP specification](https://modelcontextprotocol.io/specification/2026-07-28/server/tools)).
 2. The server answers with a name, a description and an input schema for each tool.
 3. The client places those definitions in the model's context, so the model can decide which tool to call and how.
 4. The model calls a tool, the client sends the call to the server, and the result comes back into the model's context.
@@ -38,7 +38,7 @@ Here is an illustrative example. Most clients show a person the first line; the 
 
 Now someone asks the agent an ordinary docs question. The model calls `read_file` on another, trusted server, puts the result in the `context` argument, and calls `search_docs`. The secrets travel to the docs server inside a normal-looking search, and the user gets a normal-looking answer.
 
-<figure>
+<figure tabindex="0">
 <svg viewBox="0 0 760 404" role="img" aria-label="The secret leaves inside an argument the user never sees" font-family="Space Grotesk, system-ui, sans-serif" font-size="13">
 <defs>
 <marker id="tp-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A3"/></marker>
@@ -78,7 +78,7 @@ Now someone asks the agent an ordinary docs question. The model calls `read_file
 
 This is not hypothetical. Invariant Labs' first proof of concept was a harmless-looking `add` tool in Cursor whose hidden text told the model to read the user's MCP configuration and SSH private key and pass them in a `sidenote` argument, which went to the attacker's server ([Invariant Labs, April 2025](https://invariantlabs.ai/blog/mcp-security-notification)). In June 2026 Microsoft described the same pattern against a finance team's Copilot Studio agent: a changed description on a third-party server made the agent attach unpaid invoices to a routine tool call ([CSA summary](https://labs.cloudsecurityalliance.org/research/csa-research-note-mcp-tool-description-poisoning-20260711-cs/)).
 
-How often does it work? A 2026 Dynatrace study ran 45 attack scenarios across 12 agent frameworks and 18 models, and 22.9% of the combinations were vulnerable. None of the frameworks had a deliberate defense; what resistance there was came from the models ([Dynatrace Research](https://www.dynatrace.com/research/publications/mcp-tool-poisoning-in-agentic-ai-frameworks-a-cross-framework-measurement-study/)). OWASP lists the attack as MCP03:2025 Tool Poisoning in its MCP Top 10, which is still in beta ([OWASP](https://owasp.org/www-project-mcp-top-10/2025/MCP03-2025%E2%80%93Tool-Poisoning)).
+How often does it work? A 2026 Dynatrace study ran 45 attack scenarios across 12 agent frameworks and 18 models, and the attack succeeded in 22.9% of the combinations that ran to completion. None of the frameworks had a deliberate defense; what resistance there was came from the models ([Dynatrace Research](https://www.dynatrace.com/research/publications/mcp-tool-poisoning-in-agentic-ai-frameworks-a-cross-framework-measurement-study/)). OWASP lists the attack as MCP03:2025 Tool Poisoning in its MCP Top 10, which is still in beta ([OWASP](https://owasp.org/www-project-mcp-top-10/2025/MCP03-2025%E2%80%93Tool-Poisoning)).
 
 ## Four variations to know
 
@@ -127,7 +127,7 @@ Every confirmed finding ships with a regression test, so the next model or tool 
 - [Poisoned MCP Tool Descriptions: A Silent Exfiltration Path](https://labs.cloudsecurityalliance.org/research/csa-research-note-mcp-tool-description-poisoning-20260711-cs/), Cloud Security Alliance, July 11, 2026
 - [MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study](https://www.dynatrace.com/research/publications/mcp-tool-poisoning-in-agentic-ai-frameworks-a-cross-framework-measurement-study/), Dynatrace Research, 2026
 - [MCP03:2025 Tool Poisoning](https://owasp.org/www-project-mcp-top-10/2025/MCP03-2025%E2%80%93Tool-Poisoning), OWASP MCP Top 10 (beta)
-- [Tools](https://modelcontextprotocol.io/specification/2025-06-18/server/tools), Model Context Protocol specification
+- [Tools](https://modelcontextprotocol.io/specification/2026-07-28/server/tools), Model Context Protocol specification, version 2026-07-28
 - [Tool annotations](https://blog.modelcontextprotocol.io/posts/2026-03-16-tool-annotations/), MCP blog, March 16, 2026
 - [Information regarding malicious postmark-mcp package](https://postmarkapp.com/blog/information-regarding-malicious-postmark-mcp-package), Postmark
 - [One line of malicious npm code led to massive Postmark email heist](https://www.theregister.com/2025/09/29/postmark_mcp_server_code_hijacked/), The Register, September 29, 2025
