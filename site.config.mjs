@@ -14,7 +14,7 @@ export const SITE = {
 
   // Scheduling link for scoping calls (Cal.com, Calendly, Google booking page).
   // Leave empty and every "Book a scoping call" button goes to the contact page.
-  bookingUrl: '',
+  bookingUrl: 'https://tidycal.com/breakglasslabs/30-minute-meeting',
 
   // Company page URL, or leave empty to hide the LinkedIn link.
   linkedin: 'https://www.linkedin.com/company/breakglasslabs/',
