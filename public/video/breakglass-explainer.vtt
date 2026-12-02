@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.560
+Your AI agent can read your inbox,
+
+00:00:03.600 --> 00:00:05.210
+your code and your customer data.
+
+00:00:05.250 --> 00:00:06.960
+It can act on them, too.
+
+00:00:07.900 --> 00:00:10.550
+But everything it reads is input.
+
+00:00:10.590 --> 00:00:13.180
+One line in a ticket, written for the model,
+
+00:00:13.220 --> 00:00:15.390
+can change what it does next.
+
+00:00:16.400 --> 00:00:18.910
+Most pentests weren't built for this.
+
+00:00:18.950 --> 00:00:21.220
+Breakglass Labs tests AI agents,
+
+00:00:21.260 --> 00:00:25.010
+LLM apps and MCP servers the way attackers do:
+
+00:00:25.050 --> 00:00:28.110
+hidden instructions, poisoned tool descriptions,
+
+00:00:28.150 --> 00:00:30.650
+agents with more access than their job needs,
+
+00:00:30.690 --> 00:00:34.250
+and MCP authorization that trusts too much.
+
+00:00:34.900 --> 00:00:38.570
+Choose an MCP server assessment, an LLM app pentest,
+
+00:00:38.610 --> 00:00:42.490
+an agent assessment, an exposure review, or a retainer.
+
+00:00:42.530 --> 00:00:46.850
+Fixed scope and a fixed fee, agreed before testing starts.
+
+00:00:47.900 --> 00:00:50.230
+You get a report built around attack chains,
+
+00:00:50.270 --> 00:00:52.870
+mapped to OWASP and MITRE ATLAS.
+
+00:00:52.910 --> 00:00:55.710
+A readout with your engineers. A retest.
+
+00:00:55.750 --> 00:00:58.050
+And a regression suite for your CI,
+
+00:00:58.090 --> 00:01:00.440
+so fixed issues stay fixed.
+
+00:01:01.400 --> 00:01:02.870
+Once fixes are verified,
+
+00:01:02.910 --> 00:01:06.080
+you get an attestation letter to share with your customers.
+
+00:01:07.700 --> 00:01:09.340
+Breakglass Labs.
+
+00:01:09.380 --> 00:01:11.200
+Break it before they do.
+
+00:01:11.240 --> 00:01:13.930
+Start at breakglasslabs.io.

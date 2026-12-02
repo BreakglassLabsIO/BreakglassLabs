@@ -1,0 +1,36 @@
+---
+interface Props {
+  label?: string;
+  heading?: string;
+  id?: string;
+  alt?: boolean;
+}
+const {
+  label = 'In 75 seconds',
+  heading = 'What we test and what you get',
+  id = 'video-title',
+  alt = false,
+} = Astro.props;
+---
+<section class:list={['section', alt ? 'section-alt' : 'rule-top']} aria-labelledby={id}>
+  <div class="container stack-lg">
+    <div class="section-head">
+      <p class="label">{label}</p>
+      <h2 id={id} class="h2">{heading}</h2>
+    </div>
+    <figure class="video">
+      <video controls playsinline preload="none" width="1920" height="1080" poster="/video/breakglass-explainer-poster.jpg">
+        <source src="/video/breakglass-explainer.mp4" type="video/mp4" />
+        <track kind="captions" src="/video/breakglass-explainer.vtt" srclang="en" label="English" default />
+      </video>
+    </figure>
+  </div>
+</section>
+
+<style>
+  .video { margin: 0; max-width: 960px; }
+  video {
+    display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+    background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  }
+</style>
