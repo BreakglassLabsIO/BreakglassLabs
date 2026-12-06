@@ -96,9 +96,11 @@ const frameworks = ['OWASP Top 10 for LLM Applications', 'OWASP Top 10 for Agent
             </dl>
           </div>
         ))}
-        <div class="card card-accent">
-          <h3 class="h3">Not sure which fits?</h3>
-          <p>Tell us what you are building. We will recommend a scope and send a fixed-fee proposal.</p>
+        <div class="card card-accent fit-wide">
+          <div class="fit-text">
+            <h3 class="h3">Not sure which fits?</h3>
+            <p>Tell us what you are building. We will recommend a scope and send a fixed-fee proposal.</p>
+          </div>
           <a class="btn btn-primary" href={bookingHref}>Book a scoping call</a>
         </div>
       </div>
@@ -185,6 +187,9 @@ const frameworks = ['OWASP Top 10 for LLM Applications', 'OWASP Top 10 for Agent
 </BaseLayout>
 
 <style>
+  .fit-wide { grid-column: 1 / -1; display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
+  .fit-wide .fit-text { flex: 1 1 320px; display: flex; flex-direction: column; gap: 8px; }
+  .fit-wide .btn { flex: 0 0 auto; }
   .hero .container { padding-top: clamp(56px, 8vw, 112px); padding-bottom: clamp(56px, 8vw, 112px); }
   .hero { border-bottom: 1px solid var(--hairline); }
   .cover-wrap { display: flex; justify-content: center; }
