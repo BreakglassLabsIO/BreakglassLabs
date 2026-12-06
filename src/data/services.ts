@@ -105,6 +105,32 @@ export const services: Service[] = [
     ],
   },
   {
+    slug: 'soc2-application-pentest',
+    name: 'SOC 2 Application Pentest',
+    short:
+      'The web app, API and cloud test your SOC 2 or ISO 27001 auditor asks for, with the AI features in your product tested properly instead of left out of scope.',
+    bestFor: 'Startups preparing for SOC 2 or ISO 27001',
+    length: '4 to 9 days',
+    lengthLabel: 'Typical',
+    intro: [
+      'Auditors commonly ask for a recent penetration test as evidence that you find and fix vulnerabilities. We test your web application and its API, and on the Standard scope one cloud account and your external surface too.',
+      'If your product has AI features, we can test them in the same engagement instead of leaving them out of scope. That is usually where a generic pentest stops, and where we spend most of our time.',
+    ],
+    tests: [
+      ['Web application', 'Authentication, sessions, access control between users and tenants, injection and business logic, mapped to the OWASP Top 10'],
+      ['API', 'Object- and function-level authorization, mass assignment, rate limits and data exposure, mapped to the OWASP API Security Top 10'],
+      ['Cloud configuration', 'Identity and access, storage, network exposure, logging and secrets in one AWS, Azure or GCP account (Standard scope)'],
+      ['External surface', 'Internet-facing hosts and services that belong to the product (Standard scope)'],
+      ['AI features (add-on)', 'Prompt injection, data disclosure and unsafe output handling in the LLM features inside your app'],
+    ],
+    deliverables: [
+      'A report with every finding scored in CVSS 4.0, with evidence and fixes, mapped to the OWASP lists',
+      'An executive summary your auditor and customers can read',
+      'A readout with your engineers and one retest of fixed findings within 60 days',
+      'An attestation letter for your auditor and customers once fixes are verified',
+    ],
+  },
+  {
     slug: 'retainer',
     name: 'AI Security Retainer',
     short: 'Quarterly retests, regression suite runs, review hours for new AI features, and advice when you need it.',
