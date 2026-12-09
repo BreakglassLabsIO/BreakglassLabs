@@ -24,7 +24,7 @@ Needs Node 22 or newer (`.nvmrc` pins 22).
 | `public/_headers` | Security headers and caching for Cloudflare Pages |
 | `public/` | Fonts, favicon, Apple touch icon, default social image |
 
-Generated at build time: `sitemap-index.xml`, `rss.xml`, `robots.txt`, `/.well-known/security.txt`.
+Generated at build time: `sitemap-index.xml`, `rss.xml`, `robots.txt`, `/.well-known/security.txt`, `llms.txt` (a plain-text summary for AI assistants, built from `site.config.mjs`, `src/data/services.ts` and the research posts).
 
 ## Still to fill in
 
