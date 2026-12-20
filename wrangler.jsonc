@@ -1,0 +1,10 @@
+{
+  "name": "breakglasslabs-io",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "previews": {}
+}
