@@ -3,7 +3,7 @@ title: One run isn't a result
 description: Why a single attempt against an AI system proves little either way, how to report findings that only happen some of the time, and three checks to run on your own testing.
 date: 2026-12-21
 tags: [AI security, methodology]
-draft: true
+draft: false
 ---
 
 Send a prompt injection to an agent once. If it works, you have a finding. If it fails, you have almost nothing. A model can turn down an attack nine times and follow it on the tenth, and one clean attempt can't tell those two cases apart.
